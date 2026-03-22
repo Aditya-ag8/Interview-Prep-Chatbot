@@ -1,7 +1,7 @@
 import { GoogleGenerativeAI } from '@google/generative-ai'
 
 // API key MUST be in quotes!
-const API_KEY = 'AIzaSyDsYAwQanekyVI7nz7qC7SBRt92E0qDQtc'
+const API_KEY = 'YOUR_API_KEY'
 
 console.log('🔑 API Key Check:', API_KEY !== 'PASTE_YOUR_NEW_API_KEY_HERE' ? 'Loaded ✅' : 'NOT SET ❌')
 
